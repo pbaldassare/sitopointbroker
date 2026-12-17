@@ -16,6 +16,3 @@ e seleziona `pbaldassare/sitopointbroker` su GitHub.
 | Directory radice | Radice della repository |
 | Comando di build | `exit 0` |
 | Directory di output | `public` |
-
-Prima del lancio sostituisci la pagina provvisoria e rimuovi il tag
-`robots` con valore `noindex` per consentire l'indicizzazione.

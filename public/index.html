@@ -1,31 +1,81 @@
 <!doctype html>
 <html lang="it">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex">
-    <title>Point Broker | Sito in preparazione</title>
-    <style>
-      body {
-        margin: 0;
-        min-height: 100vh;
-        min-height: 100svh;
-        display: grid;
-        place-items: center;
-        background: #102b3c;
-        color: #faf8f3;
-        font-family: system-ui, sans-serif;
-        text-align: center;
-      }
-      h1 { margin: 0; font-size: clamp(2rem, 9vw, 6rem); letter-spacing: -.055em; }
-      h1::after { content: "."; color: #61dbc4; }
-      p { color: #c4d6df; }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1>Point Broker</h1>
-      <p>Il nuovo sito è in preparazione.</p>
-    </main>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Point Broker — La rete degli intermediari assicurativi</title>
+  <meta name="description" content="Carica e salva gratuitamente le tue tariffe RCA e CVT. Scopri opportunità di collaborazione con altri intermediari su Point Broker, un servizio di Brokeriamo e Infodrive.">
+  <link rel="icon" href="logo.svg">
+  <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="inizio">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 2q4 1 4 7"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inizio"><img src="logo.svg" alt="" width="42" height="42">Point Broker</a>
+    <nav id="nav" aria-label="Principale">
+      <a href="#piattaforma">La piattaforma</a><a href="#come">Come funziona</a><a href="#soluzioni">Soluzioni</a><a href="#faq">FAQ</a>
+    </nav>
+    <button class="pill access">Richiedi accesso <svg class="up"><use href="#arrow"/></svg></button>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+  </div>
+</header>
+<main>
+  <section id="piattaforma">
+    <img class="photo" src="intermediari.webp" alt="Due intermediari consultano insieme un tablet" width="1536" height="1024" fetchpriority="high">
+    <div class="wrap">
+      <div class="label"><svg><use href="#people"/></svg>Il social network assicurativo</div>
+      <h1>Qui ogni<br>intermediario<br><em>è a casa sua.</em></h1>
+      <p>Carica e salva <strong>gratuitamente</strong> le tue tariffe RCA e CVT. Entra in contatto con altri intermediari e scopri nuove opportunità di collaborazione.</p>
+      <div class="actions">
+        <button class="pill access">Entra nella rete <svg><use href="#arrow"/></svg></button>
+        <a href="#come">Come funziona <svg class="down"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="by">Un servizio di <b>Brokeriamo</b><span>×</span><b>Infodrive</b></div>
+    </div>
+  </section>
+  <section id="soluzioni" aria-label="Soluzioni assicurative">
+    <div class="wrap vehicles">
+      <button><svg viewBox="0 0 48 32"><path d="M5 24H2v-8l6-2 7-8h14l8 8 8 3v7h-5m-10 0H16M8 14h29M23 6v8"/><circle cx="11" cy="24" r="5"/><circle cx="35" cy="24" r="5"/></svg>RCA Auto</button>
+      <button><svg viewBox="0 0 48 32"><circle cx="9" cy="22" r="7"/><circle cx="39" cy="22" r="7"/><path d="m39 22-9-18h-6m7 4h6v4h-4m-1-2H21l-5 5-7 7h13l9-10M21 22l-5-10L4 9"/></svg>Moto</button>
+      <button><svg viewBox="0 0 48 32"><path d="M6 24H2V5h26v19H16m12 0h3m10 0h5v-8l-6-7H28m6 0v8h11"/><circle cx="11" cy="24" r="5"/><circle cx="36" cy="24" r="5"/></svg>Autocarri</button>
+      <button><svg viewBox="0 0 48 32"><path d="M6 25H2V3h33q5 0 5 6H29v16H15m15 0h2m9 0h5v-7l-6-9m-6 0v9h12M7 8h8v6H7zm12 17V8h6v17"/><circle cx="10.5" cy="25" r="4.5"/><circle cx="36.5" cy="25" r="4.5"/></svg>Camper</button>
+      <button><svg viewBox="0 0 48 32"><path d="M24 2q5 4 12 5 1 17-12 23Q11 24 12 7q7-1 12-5Zm-5 13 4 4 7-8"/></svg>CVT</button>
+    </div>
+    <p id="detail" class="wrap" aria-live="polite" hidden></p>
+  </section>
+  <section id="come" class="wrap space">
+    <div class="label">Come funziona</div>
+    <h2>Le tue tariffe, <em>la tua rete.</em></h2>
+    <div class="steps">
+      <article><span>01</span><h3>Carica gratuitamente</h3><p>Parti dalle tariffe che già proponi ai tuoi clienti. Puoi inserirle su Point Broker senza costi di caricamento.</p></article>
+      <article><span>02</span><h3>Ritrova le tue tariffe</h3><p>Salva le tariffe nel tuo spazio personale. Quando un cliente ti chiede una soluzione per la sua moto o il suo camper, sai dove cercare.</p></article>
+      <article><span>03</span><h3>Collabora con i colleghi</h3><p>Ti manca una proposta per un autocarro? Confrontati con chi segue quel settore. A tua volta puoi offrire la tua esperienza ad altri intermediari.</p></article>
+    </div>
+  </section>
+  <section id="faq"><div class="wrap space">
+    <h2>Domande <em>frequenti.</em></h2>
+    <div>
+      <details><summary>Chi può entrare in Point Broker?</summary><p>La rete è aperta a tutti gli intermediari assicurativi, sia a chi lavora in autonomia sia a chi fa parte di un’agenzia o di una società di brokeraggio.</p></details>
+      <details><summary>Quanto costa caricare le tariffe?</summary><p>Ogni intermediario può caricare e salvare gratuitamente le proprie tariffe in piattaforma.</p></details>
+      <details><summary>Quali soluzioni posso trovare?</summary><p>La rete copre la responsabilità civile per auto, moto, autocarri e camper e le garanzie Corpi Veicoli Terrestri (CVT), come furto e incendio.</p></details>
+      <details><summary>Come richiedo l’accesso?</summary><p>Seleziona “Entra nella rete” e invia la richiesta via email a Brokeriamo per ricevere le indicazioni di accesso.</p></details>
+    </div>
+  </div></section>
+  <section class="end"><div class="wrap space"><h2>Entra in <em>Point Broker.</em></h2><button class="pill access">Richiedi accesso <svg class="up"><use href="#arrow"/></svg></button></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#inizio"><img src="logo.svg" alt="" width="34" height="34">Point Broker</a>Un servizio di Brokeriamo e Infodrive<a href="mailto:info@brokeriamo.com">info@brokeriamo.com</a></footer>
+<dialog aria-labelledby="titolo">
+  <form method="dialog"><button aria-label="Chiudi">×</button></form>
+  <h2 id="titolo">Entra nella rete</h2>
+  <p>Scrivi a Brokeriamo indicando il tuo nome e l’agenzia o la società per cui lavori. Ti si aprirà un’email già pronta da completare e inviare.</p>
+  <a class="pill" href="mailto:info@brokeriamo.com?subject=Richiesta%20accesso%20Point%20Broker&amp;body=Buongiorno%2C%0D%0Avorrei%20ricevere%20le%20indicazioni%20per%20accedere%20a%20Point%20Broker.%0D%0ANome%20e%20cognome%3A%20%0D%0AAgenzia%20o%20societ%C3%A0%3A%20">Apri email <svg class="up"><use href="#arrow"/></svg></a>
+  <small>info@brokeriamo.com</small>
+</dialog>
+</body>
 </html>
