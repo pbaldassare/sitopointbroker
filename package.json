@@ -1,0 +1,7 @@
+{
+  "name": "sitopointbroker",
+  "private": true,
+  "scripts": {
+    "build": "node --check public/app.js && node check-site.cjs"
+  }
+}

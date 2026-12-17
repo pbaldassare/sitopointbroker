@@ -14,5 +14,5 @@ e seleziona `pbaldassare/sitopointbroker` su GitHub.
 | Branch di produzione | `main` |
 | Framework | None |
 | Directory radice | Radice della repository |
-| Comando di build | `exit 0` |
+| Comando di build | `npm run build` |
 | Directory di output | `public` |
