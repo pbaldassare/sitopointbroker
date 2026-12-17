@@ -9,13 +9,6 @@ nav.onclick = () => toggleMenu(false);
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') toggleMenu(false);
 });
-const dialog = document.querySelector('dialog');
-document.querySelectorAll('.access').forEach(button => {
-  button.onclick = () => {
-    toggleMenu(false);
-    dialog.showModal();
-  };
-});
 const examples = [
   'RCA Auto · Salva le tariffe per le autovetture e confrontati con la rete sulle alternative per i rinnovi.',
   'Moto · Cerchi una soluzione per chi usa la moto solo in estate? Chiedi ai colleghi quali tariffe prevedono la sospensione.',
