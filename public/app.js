@@ -28,3 +28,27 @@ buttons.forEach((button, i) => {
     detail.textContent = open ? examples[i] : '';
   };
 });
+
+const filters = document.querySelector('#tariffe .filters');
+const vehicle = filters.querySelector('#vehicle');
+const access = filters.querySelector('#access');
+const box = filters.querySelector('#box');
+const rates = document.querySelectorAll('#tariffe tbody tr');
+
+function filterRates() {
+  let count = 0;
+  const column = Number(vehicle.value);
+  for (const row of rates) {
+    const offer = row.cells[column];
+    row.hidden = (column > 0 && (offer.classList.contains('no') || offer.textContent === 'Da verificare'))
+      || (access.value !== '' && row.cells[5].textContent !== access.value)
+      || (box.checked && row.cells[4].classList.contains('no'));
+    if (!row.hidden) count++;
+  }
+  filters.querySelector('output').textContent = count === 0 ? 'Nessuna compagnia con questi filtri'
+    : count === 1 ? '1 compagnia' : count + ' compagnie';
+}
+
+filters.addEventListener('change', filterRates);
+filters.hidden = false;
+filterRates();

@@ -19,7 +19,7 @@
   <div class="wrap bar">
     <a class="brand" href="#inizio"><img src="logo.svg" alt="" width="42" height="42">Point Broker</a>
     <nav id="nav" aria-label="Principale">
-      <a href="#piattaforma">La piattaforma</a><a href="#come">Come funziona</a><a href="#soluzioni">Soluzioni</a><a href="#faq">FAQ</a>
+      <a href="#piattaforma">La piattaforma</a><a href="#come">Come funziona</a><a href="#soluzioni">Soluzioni</a><a href="#tariffe">Tariffe</a><a href="#faq">FAQ</a>
     </nav>
     <a class="pill" href="https://piattaforma.pointbroker.it/">Area riservata <svg class="up"><use href="#arrow"/></svg></a>
     <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
@@ -56,6 +56,59 @@
       <article><span>02</span><h3>Ritrova le tue tariffe</h3><p>Salva le tariffe nel tuo spazio personale. Quando un cliente ti chiede una soluzione per la sua moto o il suo camper, sai dove cercare.</p></article>
       <article><span>03</span><h3>Collabora con i colleghi</h3><p>Ti manca una proposta per un autocarro? Confrontati con chi segue quel settore. A tua volta puoi offrire la tua esperienza ad altri intermediari.</p></article>
     </div>
+  </section>
+  <section id="tariffe" class="wrap space" aria-labelledby="titolo-tariffe">
+    <h2 id="titolo-tariffe">Tariffe <em>disponibili.</em></h2>
+    <p>Per ottenere un preventivo servono le credenziali del portale della compagnia. Le tariffe in convenzione richiedono anche un accordo dedicato.</p>
+    <div class="filters" hidden>
+      <label>Veicolo
+        <select id="vehicle">
+          <option value="0">Tutti i veicoli</option>
+          <option value="1">Auto</option>
+          <option value="2">Moto</option>
+          <option value="3">Autocarri</option>
+        </select>
+      </label>
+      <label>Accesso
+        <select id="access">
+          <option value="">Tutte le tariffe</option>
+          <option>Tariffa base</option>
+          <option>In convenzione</option>
+        </select>
+      </label>
+      <label><input id="box" type="checkbox"> Con scatola nera</label>
+      <output aria-live="polite"></output>
+    </div>
+    <table aria-labelledby="titolo-tariffe">
+      <thead>
+        <tr><th scope="col">Compagnia</th><th scope="col">Auto</th><th scope="col">Moto</th><th scope="col">Autocarri</th><th scope="col">Scatola nera</th><th scope="col">Accesso</th></tr>
+      </thead>
+      <tbody>
+          <tr><th scope="row">Adriatic</th><td>Sì</td><td class="no">No</td><td>≤ 35 q.li</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">AXA</th><td>Sì</td><td>Sì</td><td>Sì</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Bene Assicurazioni</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">ConTe</th><td>Sì</td><td>Sì</td><td class="no">No</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Euroherc</th><td>Sì</td><td class="no">No</td><td>≤ 35 q.li</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Genialpiù</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Groupama</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">HDI</th><td>Sì</td><td>Sì</td><td>Sì</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Italiana Assicurazioni</th><td>Sì</td><td>Sì</td><td>Sì</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">ITAS</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Linear Next</th><td>Sì</td><td>Sì</td><td>solo VAN</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Motoplatinum</th><td class="no">No</td><td>Sì</td><td class="no">No</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Nobis</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Prima.it</th><td>Sì</td><td>Sì</td><td>≤ 35 q.li</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Sara</th><td>Sì</td><td>Sì</td><td class="no">No</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Unipol</th><td>Sì</td><td>Sì</td><td>Sì</td><td>Sì</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Verti Professional</th><td>Sì</td><td class="no">No</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Wakam</th><td>Sì</td><td>Sì</td><td class="no">No</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Zurich</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>Tariffa base</td></tr>
+          <tr><th scope="row">Allianz</th><td>Sì</td><td>Sì</td><td>Sì</td><td>Sì</td><td>In convenzione</td></tr>
+          <tr><th scope="row">Generali Cargo</th><td>Sì</td><td>Da verificare</td><td>Sì</td><td class="no">No</td><td>In convenzione</td></tr>
+          <tr><th scope="row">VHV Assicurazioni</th><td>Sì</td><td>Sì</td><td>Sì</td><td class="no">No</td><td>In convenzione</td></tr>
+      </tbody>
+    </table>
+    <p class="note">I nomi delle compagnie appartengono ai rispettivi titolari e servono a identificare le tariffe.</p>
   </section>
   <section id="faq"><div class="wrap space">
     <h2>Domande <em>frequenti.</em></h2>
